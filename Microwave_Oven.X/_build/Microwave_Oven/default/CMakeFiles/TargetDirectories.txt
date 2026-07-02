@@ -1,0 +1,4 @@
+C:/Users/Ayush Pharande/MPLABXProjects/MC_Projects/Microwave_Oven.X/_build/Microwave_Oven/default/CMakeFiles/Microwave_Oven_default_default_XC8_compile.dir
+C:/Users/Ayush Pharande/MPLABXProjects/MC_Projects/Microwave_Oven.X/_build/Microwave_Oven/default/CMakeFiles/Microwave_Oven_default_image_zIeFm0ER.dir
+C:/Users/Ayush Pharande/MPLABXProjects/MC_Projects/Microwave_Oven.X/_build/Microwave_Oven/default/CMakeFiles/edit_cache.dir
+C:/Users/Ayush Pharande/MPLABXProjects/MC_Projects/Microwave_Oven.X/_build/Microwave_Oven/default/CMakeFiles/rebuild_cache.dir
